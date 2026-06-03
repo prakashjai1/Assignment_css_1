@@ -1,0 +1,29 @@
+.red_heading{
+    color: red;
+    
+}
+.green_heading{
+    color: rgba(15, 248, 15, 0.959);
+}
+ol li{
+    line-height:40px;
+}
+
+ul{
+    margin-top: 50px;
+}
+ul li{
+    
+    color: #A52A2A;
+    letter-spacing: 5px;
+}
+small{
+    color: #A52A2A;
+    font-size: 9px;
+}
+p,a{
+   color: #A52A2A;
+}
+.dark_red{
+    color: #A52A2A;
+}
